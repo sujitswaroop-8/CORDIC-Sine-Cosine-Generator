@@ -191,7 +191,7 @@ The design was verified against mathematical reference values for all **361 test
 - At **8 iterations**, the worst error is about **0.00744**, roughly 3.7× over the limit.
 - **Trade-off:** 4 more iterations cost 4 more clock cycles and reduce the error by about **11×**.
 
-![Accuracy and performance comparison](simulation/results_comparison.png)
+![Accuracy and performance comparison](Simulation/results_comparison.png)
 
 ### Detailed Results
 
@@ -209,7 +209,7 @@ The design was verified against mathematical reference values for all **361 test
 | Clocks per result | 10 | 14 |
 | Failed cases | 0 | 0 |
 
-![Detailed results](simulation/results_detailed.png)
+![Detailed results](Simulation/results_detailed.png)
 
 ### Simulation Waveforms (8 vs 12 Iterations)
 
@@ -219,13 +219,13 @@ The waveforms below show the start of the angular sweep (-180° onward). Each re
 
 | 8 Iterations | 12 Iterations |
 |---|---|
-| ![8-iteration cosine](simulation/waveform_8iter_cosine.png) | ![12-iteration cosine](simulation/waveform_12iter_cosine.png) |
+| ![8-iteration cosine](Simulation/waveform_8iter_cosine.png) | ![12-iteration cosine](Simulation/waveform_12iter_cosine.png) |
 
 **Sine**
 
 | 8 Iterations | 12 Iterations |
 |---|---|
-| ![8-iteration sine](simulation/waveform_8iter_sine.png) | ![12-iteration sine](simulation/waveform_12iter_sine.png) |
+| ![8-iteration sine](Simulation/waveform_8iter_sine.png) | ![12-iteration sine](Simulation/waveform_12iter_sine.png) |
 
 Each waveform shows `clk`, `rst`, `start`, `done`, the actual angle, reference and actual values, the error and running-maximum error, the Q14 fixed-point output (`cos_out` / `sin_out`) and the internal angle input (`angle_in`, in 1/256 degree units).
 
@@ -309,7 +309,7 @@ CORDIC-Sine-Cosine-Generator/
 
 ## Author
 
-**Sujit Swaroop**
+**Natty Sujit Swaroop**
 B.Tech – Electronics and Communication Engineering
 Motilal Nehru National Institute of Technology Allahabad (MNNIT Allahabad)
 
