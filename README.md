@@ -272,7 +272,7 @@ CORDIC-Sine-Cosine-Generator/
 
 ## Author
 
-**Sujit Swaroop**
+**Natty Sujit Swaroop**
 B.Tech – Electronics and Communication Engineering
 Motilal Nehru National Institute of Technology Allahabad (MNNIT Allahabad)
 
